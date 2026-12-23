@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# ttwarm — запуск TikTok Warmer (GUI) из любого места
+set -euo pipefail
+DIR="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+exec python3 "$DIR/app.py" "$@"
